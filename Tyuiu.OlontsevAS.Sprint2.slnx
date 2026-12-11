@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.OlontsevAS.Sprint2.Task0.V28.Lib/Tyuiu.OlontsevAS.Sprint2.Task0.V28.Lib.csproj" />
+    <Project Path="Tyuiu.OlontsevAS.Sprint2.Task0.V28.Test/Tyuiu.OlontsevAS.Sprint2.Task0.V28.Test.csproj" />
+    <Project Path="Tyuiu.OlontsevAS.Sprint2.Task0.V28/Tyuiu.OlontsevAS.Sprint2.Task0.V28.csproj" />
+  </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.OlontsevAS.Sprint2.Task1.V6.Lib/Tyuiu.OlontsevAS.Sprint2.Task1.V6.Lib.csproj" />
+    <Project Path="Tyuiu.OlontsevAS.Sprint2.Task1.V6.Test/Tyuiu.OlontsevAS.Sprint2.Task1.V6.Test.csproj" />
+    <Project Path="Tyuiu.OlontsevAS.Sprint2.Task1.V6/Tyuiu.OlontsevAS.Sprint2.Task1.V6.csproj" />
+  </Folder>
+</Solution>
