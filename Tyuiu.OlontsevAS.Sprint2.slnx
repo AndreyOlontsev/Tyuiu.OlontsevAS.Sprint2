@@ -29,4 +29,14 @@
     <Project Path="Tyuiu.OlontsevAS.Sprint2.Task5.V3.Test/Tyuiu.OlontsevAS.Sprint2.Task5.V3.Test.csproj" />
     <Project Path="Tyuiu.OlontsevAS.Sprint2.Task5.V3/Tyuiu.OlontsevAS.Sprint2.Task5.V3.csproj" />
   </Folder>
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.OlontsevAS.Sprint2.Task6.V15.Lib/Tyuiu.OlontsevAS.Sprint2.Task6.V15.Lib.csproj" />
+    <Project Path="Tyuiu.OlontsevAS.Sprint2.Task6.V15.Test/Tyuiu.OlontsevAS.Sprint2.Task6.V15.Test.csproj" />
+    <Project Path="Tyuiu.OlontsevAS.Sprint2.Task6.V15/Tyuiu.OlontsevAS.Sprint2.Task6.V15.csproj" />
+  </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.OlontsevAS.Sprint2.Task7.V1.Lib/Tyuiu.OlontsevAS.Sprint2.Task7.V1.Lib.csproj" />
+    <Project Path="Tyuiu.OlontsevAS.Sprint2.Task7.V1.Test/Tyuiu.OlontsevAS.Sprint2.Task7.V1.Test.csproj" />
+    <Project Path="Tyuiu.OlontsevAS.Sprint2.Task7.V1/Tyuiu.OlontsevAS.Sprint2.Task7.V1.csproj" />
+  </Folder>
 </Solution>
